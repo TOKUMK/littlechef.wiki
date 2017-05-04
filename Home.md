@@ -10,8 +10,6 @@ https://imgur.com/a/5pvIy
 
 # Database Design
 
-![](https://imgur.com/a/5pvIy)
-
-![v1 of database design](https://imgur.com/a/5pvIy)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/5pvIy"><a href="//imgur.com/5pvIy"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 
