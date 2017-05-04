@@ -8,4 +8,8 @@ littlechef was inspired by my love of technology, and passion for food and nutri
 
 # Use Case
 
-# Database
+# Database Design
+
+![v1 of database design](https://imgur.com/a/5pvIy)
+
+
