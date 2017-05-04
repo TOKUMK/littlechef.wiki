@@ -9,7 +9,7 @@ littlechef was inspired by my love of technology, and passion for food and nutri
 # Use Case
 
 # Database Design
-
-![](https://imgur.com/a/5pvIy)
+ 
+![](docs/er_model_v1.png)
 
 
